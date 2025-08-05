@@ -1,0 +1,28 @@
+
+ORDNERSTRUKTUR (mit Ansatz to pre-extract Frames):
+
+- Frames extracted
+  - Wochenschau_NR_511
+    - with_faces
+      - frame_4379.jpg
+      - ...
+  - Wochenschau_NR_512
+    - with_faces
+      - frame_4379.jpg
+      - ...
+  - Wochenschau_NR_513
+    - with_faces
+      - frame_4379.jpg
+      - ...
+
+- COCO jsons - GT annotations
+  - Wochenschau_NR_511.json
+  - Wochenschau_NR_512.json
+  - Wochenschau_NR_513.json
+
+- COCO jsons - annotations of compared models 
+  - yolov8m-face_results_coco_format_1940-06-20 - Die Deutsche Wochenschau Nr. 511 (14m 55s, 640x480, Tonstoerungen).json
+  - MODELL-2_results_coco_format_1940-06-20 - Die Deutsche Wochenschau Nr. 511 (14m 55s, 640x480, Tonstoerungen).json
+
+
+------------------------------------------------------------------------------------------------------------------
