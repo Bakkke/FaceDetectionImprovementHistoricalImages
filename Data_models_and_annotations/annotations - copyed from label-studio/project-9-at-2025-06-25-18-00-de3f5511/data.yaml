@@ -1,0 +1,7 @@
+names:
+- face
+nc: 1
+train: D:/UNI ADD/BA 2023/PROG BA/FACE-DETECTION-IMPROVEMENT\Data\Data_models_and_annotations\annotations
+  - copyed from label-studio\project-9-at-2025-06-25-18-00-de3f5511\images
+val: D:/UNI ADD/BA 2023/PROG BA/FACE-DETECTION-IMPROVEMENT\Data\Data_models_and_annotations\annotations
+  - copyed from label-studio\project-9-at-2025-06-25-18-00-de3f5511\val_images
